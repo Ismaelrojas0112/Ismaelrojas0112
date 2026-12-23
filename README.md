@@ -29,10 +29,7 @@ IDIOMAS       = Español (nativo) · Inglés B2
 
 ### `> ls /tech-stack`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/stack?username=Ismaelrojas0112&theme=github-dark&style=terminal&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/stack?username=Ismaelrojas0112&theme=github-dark&style=terminal&mode=light" width="100%" alt="tech stack" />
-</picture>
+<img src="https://raw.githubusercontent.com/Ismaelrojas0112/Ismaelrojas0112/main/stack.svg" width="100%" alt="Tech stack de Ismael Rojas Carlos" />
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white" />
@@ -159,10 +156,7 @@ Proyecto colaborativo del sitio web de IEEE Computational Intelligence Society e
 
 ### `> git stats --global`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/stats?username=Ismaelrojas0112&theme=github-dark&style=terminal&mode=dark" />
-  <img src="https://www.gitskins.com/api/section/stats?username=Ismaelrojas0112&theme=github-dark&style=terminal&mode=light" width="100%" alt="git stats" />
-</picture>
+<img src="https://raw.githubusercontent.com/Ismaelrojas0112/Ismaelrojas0112/main/stats.svg" width="100%" alt="Estadísticas de GitHub de Ismael Rojas Carlos" />
 
 ---
 
