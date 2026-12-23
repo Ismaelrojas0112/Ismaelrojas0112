@@ -1,0 +1,36 @@
+name: actualizar tarjeta de stats
+
+on:
+  schedule: # una vez al día
+    - cron: '23 5 * * *'
+  workflow_dispatch: # permite ejecutarlo manualmente
+  push:
+    branches:
+      - main
+    paths:
+      - scripts/stats.py
+      - .github/workflows/stats.yml
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: generar stats.svg
+        run: python3 scripts/stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: guardar solo si hubo cambios
+        run: |
+          git add stats.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar stats.svg"
+          git push
