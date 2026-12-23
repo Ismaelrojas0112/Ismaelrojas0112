@@ -2,10 +2,9 @@
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:15px}
 .k{fill:#58a6ff;font-weight:600}.v{fill:#e6edf3}.s{fill:#c9d1d9;font-size:13px}.t{fill:#8b949e;font-size:13px}.p{fill:#3fb950;font-weight:600}
-.o{fill:none;stroke:#58a6ff;stroke-width:3;stroke-linecap:round;animation:o 2.4s infinite}
-.o2{animation-delay:.3s}.o3{animation-delay:.6s}
-@keyframes o{0%,100%{opacity:.3}40%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.o{animation:none}}
+.n{animation:n 2.4s infinite}.n1{animation-delay:.3s}.n2{animation-delay:.6s}
+@keyframes n{0%,100%{opacity:.55}40%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.n{animation:none}}
 </style>
 <clipPath id="c"><rect x="300" y="278" width="520" height="10" rx="5"/></clipPath>
 <rect x=".5" y=".5" width="859" height="359" rx="10" fill="#0d1117" stroke="#30363d"/>
@@ -13,12 +12,9 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,mo
 <circle cx="22" cy="19" r="6" fill="#ff5f56"/><circle cx="42" cy="19" r="6" fill="#ffbd2e"/><circle cx="62" cy="19" r="6" fill="#27c93f"/>
 <text x="430" y="23" text-anchor="middle" class="t">ismael@github: ~</text>
 <text x="40" y="72"><tspan class="p">ismael@github</tspan><tspan class="v">:~$ git stats --global</tspan></text>
-<g transform="translate(150 178)">
-<path class="o" d="M-19 -19a27 27 0 0 0 0 38M19 -19a27 27 0 0 1 0 38"/>
-<path class="o o2" d="M-37 -37a52 52 0 0 0 0 74M37 -37a52 52 0 0 1 0 74"/>
-<path class="o o3" d="M-55 -55a78 78 0 0 0 0 110M55 -55a78 78 0 0 1 0 110"/>
-<path d="M0 8L-36 130M0 8L36 130M-11 45H11M-22 82H22M-11 45L22 82M11 45L-22 82M-22 82L36 130M22 82L-36 130" fill="none" stroke="#3fb950" stroke-width="3" stroke-linecap="round"/>
-<circle r="9" fill="#3fb950"/></g>
+<g transform="translate(152 218)"><path d="M-62 50a38 38 0 0 1-6-75a52 52 0 0 1 98-22a42 42 0 0 1 48 41a30 30 0 0 1-8 56z" transform="scale(1.2)" fill="#161b22" stroke="#58a6ff" stroke-width="2.50" stroke-linejoin="round"/>
+<g transform="translate(4 -2)"><path d="M-52 -20L0 -38M-52 -20L0 0M-52 -20L0 38M-52 20L0 -38M-52 20L0 0M-52 20L0 38M0 -38L52 -20M0 -38L52 20M0 0L52 -20M0 0L52 20M0 38L52 -20M0 38L52 20" stroke="#484f58" stroke-width="1.5" fill="none"/>
+<circle class="n n0" cx="-52" cy="-20" r="8" fill="#3fb950"/><circle class="n n0" cx="-52" cy="20" r="8" fill="#3fb950"/><circle class="n n1" cx="0" cy="-38" r="8" fill="#58a6ff"/><circle class="n n1" cx="0" cy="0" r="8" fill="#58a6ff"/><circle class="n n1" cx="0" cy="38" r="8" fill="#58a6ff"/><circle class="n n2" cx="52" cy="-20" r="8" fill="#bc8cff"/><circle class="n n2" cx="52" cy="20" r="8" fill="#bc8cff"/></g></g>
 <path d="M300 100h520" stroke="#30363d"/>
-<text x="300" y="126" class="k">Nombre</text><text x="450" y="126" class="v">Ismael Rojas Carlos</text><text x="300" y="151" class="k">Rol</text><text x="450" y="151" class="v">Cloud &amp; Automation Engineer</text><text x="300" y="176" class="k">Contribuciones</text><text x="450" y="176" class="v">54 en el último año</text><text x="300" y="201" class="k">Días activos</text><text x="450" y="201" class="v">23 días</text><text x="300" y="226" class="k">Mejor racha</text><text x="450" y="226" class="v">3 días seguidos</text><text x="300" y="251" class="k">Repos públicos</text><text x="450" y="251" class="v">8</text><g clip-path="url(#c)"><rect x="300.0" y="278" width="312.2" height="10" fill="#f1e05a"/><rect x="612.2" y="278" width="93.6" height="10" fill="#3178c6"/><rect x="705.9" y="278" width="92.0" height="10" fill="#3572A5"/><rect x="797.8" y="278" width="14.6" height="10" fill="#e34c26"/><rect x="812.5" y="278" width="7.5" height="10" fill="#C1F12E"/></g><circle cx="305" cy="309" r="5" fill="#f1e05a"/><text x="317" y="313" class="s">JavaScript 60%</text><circle cx="481" cy="309" r="5" fill="#3178c6"/><text x="493" y="313" class="s">TypeScript 18%</text><circle cx="657" cy="309" r="5" fill="#3572A5"/><text x="669" y="313" class="s">Python 18%</text><circle cx="305" cy="332" r="5" fill="#e34c26"/><text x="317" y="336" class="s">HTML 3%</text><circle cx="481" cy="332" r="5" fill="#C1F12E"/><text x="493" y="336" class="s">Batchfile 1%</text>
+<text x="300" y="126" class="k">Nombre</text><text x="450" y="126" class="v">Ismael Rojas Carlos</text><text x="300" y="151" class="k">Rol</text><text x="450" y="151" class="v">Cloud &amp; Automation Engineer</text><text x="300" y="176" class="k">Contribuciones</text><text x="450" y="176" class="v">243 en el último año</text><text x="300" y="201" class="k">Días activos</text><text x="450" y="201" class="v">62 días</text><text x="300" y="226" class="k">Mejor racha</text><text x="450" y="226" class="v">5 días seguidos</text><text x="300" y="251" class="k">Repos públicos</text><text x="450" y="251" class="v">8</text><g clip-path="url(#c)"><rect x="300.0" y="278" width="312.2" height="10" fill="#f1e05a"/><rect x="612.2" y="278" width="93.6" height="10" fill="#3178c6"/><rect x="705.9" y="278" width="92.0" height="10" fill="#3572A5"/><rect x="797.8" y="278" width="14.6" height="10" fill="#e34c26"/><rect x="812.5" y="278" width="7.5" height="10" fill="#C1F12E"/></g><circle cx="305" cy="309" r="5" fill="#f1e05a"/><text x="317" y="313" class="s">JavaScript 60%</text><circle cx="481" cy="309" r="5" fill="#3178c6"/><text x="493" y="313" class="s">TypeScript 18%</text><circle cx="657" cy="309" r="5" fill="#3572A5"/><text x="669" y="313" class="s">Python 18%</text><circle cx="305" cy="332" r="5" fill="#e34c26"/><text x="317" y="336" class="s">HTML 3%</text><circle cx="481" cy="332" r="5" fill="#C1F12E"/><text x="493" y="336" class="s">Batchfile 1%</text>
 </svg>
