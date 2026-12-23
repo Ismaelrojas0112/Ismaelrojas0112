@@ -6,11 +6,13 @@ import urllib.request
 from html import escape
 
 LOGIN = os.environ.get("GITHUB_REPOSITORY_OWNER", "Ismaelrojas0112")
+# El token del Action no ve los repos privados: actualiza este numero a mano.
+PRIVATE_REPOS = 8
 QUERY = """
 query($login: String!) {
   user(login: $login) {
+    publicRepos: repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
-      totalCount
       nodes {
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name color } }
@@ -64,16 +66,17 @@ def render(user):
     total = sum(v[0] for _, v in top) or 1
 
     filas = [
-        ("Nombre", "Ismael Rojas Carlos"),
-        ("Rol", "Cloud & Automation Engineer · AI Builder"),
-        ("Contribuciones", "%d en el último año" % cal["totalContributions"]),
-        ("Días activos", plural(activos, "día", "días")),
-        ("Mejor racha", plural(mejor, "día seguido", "días seguidos")),
-        ("Repos públicos", str(user["repositories"]["totalCount"])),
+        ("Name", "Ismael Rojas Carlos"),
+        ("Role", "Cloud & Automation Engineer · AI Builder"),
+        ("Contributions", "%d in the last year" % cal["totalContributions"]),
+        ("Active days", plural(activos, "day", "days")),
+        ("Best streak", plural(mejor, "day in a row", "days in a row")),
+        ("Public repos", str(user["publicRepos"]["totalCount"])),
+        ("Private repos", str(PRIVATE_REPOS)),
     ]
     texto = "".join(
         '<text x="300" y="%d" class="k">%s</text><text x="450" y="%d" class="v">%s</text>'
-        % (126 + i * 25, escape(k), 126 + i * 25, escape(v)) for i, (k, v) in enumerate(filas))
+        % (124 + i * 22, escape(k), 124 + i * 22, escape(v)) for i, (k, v) in enumerate(filas))
 
     barra, leyenda, x = "", "", 300.0
     for i, (name, (size, color)) in enumerate(top):
@@ -84,7 +87,7 @@ def render(user):
         leyenda += ('<circle cx="%d" cy="%d" r="5" fill="%s"/><text x="%d" y="%d" class="s">%s %.0f%%</text>'
                     % (lx + 5, ly - 4, color, lx + 17, ly, escape(name), 100 * size / total))
 
-    return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" role="img" aria-label="Estadísticas de GitHub de Ismael Rojas Carlos">
+    return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" role="img" aria-label="GitHub stats for Ismael Rojas Carlos">
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:15px}
 .k{fill:#58a6ff;font-weight:600}.v{fill:#e6edf3}.s{fill:#c9d1d9;font-size:13px}.t{fill:#8b949e;font-size:13px}.p{fill:#3fb950;font-weight:600}
