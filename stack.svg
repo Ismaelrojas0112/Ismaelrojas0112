@@ -9,27 +9,33 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,mo
 <text x="430" y="23" text-anchor="middle" class="t">ismael@github: ~</text>
 <text x="40" y="72"><tspan class="p">ismael@github</tspan><tspan class="v">:~$ ls /tech-stack</tspan></text>
 <text x="40" y="112" class="d" fill="#58a6ff">lenguajes/</text>
-<rect x="170" y="92" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="248" y="112" text-anchor="middle" class="v">Python</text>
-<rect x="336" y="92" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="414" y="112" text-anchor="middle" class="v">TypeScript</text>
-<rect x="502" y="92" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="580" y="112" text-anchor="middle" class="v">JavaScript</text>
+<rect x="160" y="92" width="78" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="199" y="112" text-anchor="middle" class="v">Python</text>
+<rect x="248" y="92" width="114" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="305" y="112" text-anchor="middle" class="v">TypeScript</text>
+<rect x="372" y="92" width="114" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="429" y="112" text-anchor="middle" class="v">JavaScript</text>
+<rect x="496" y="92" width="60" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="526" y="112" text-anchor="middle" class="v">Java</text>
+<rect x="566" y="92" width="33" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="582.5" y="112" text-anchor="middle" class="v">C</text>
+<rect x="609" y="92" width="51" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="634.5" y="112" text-anchor="middle" class="v">C++</text>
 <text x="40" y="152" class="d" fill="#bc8cff">frontend/</text>
-<rect x="170" y="132" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="248" y="152" text-anchor="middle" class="v">React</text>
-<rect x="336" y="132" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="414" y="152" text-anchor="middle" class="v">Next.js</text>
-<rect x="502" y="132" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="580" y="152" text-anchor="middle" class="v">Vite</text>
-<rect x="668" y="132" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="746" y="152" text-anchor="middle" class="v">Flutter</text>
+<rect x="160" y="132" width="69" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="194.5" y="152" text-anchor="middle" class="v">React</text>
+<rect x="239" y="132" width="87" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="282.5" y="152" text-anchor="middle" class="v">Next.js</text>
+<rect x="336" y="132" width="60" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="366" y="152" text-anchor="middle" class="v">Vite</text>
+<rect x="406" y="132" width="87" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="449.5" y="152" text-anchor="middle" class="v">Flutter</text>
 <text x="40" y="192" class="d" fill="#3fb950">backend/</text>
-<rect x="170" y="172" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="248" y="192" text-anchor="middle" class="v">FastAPI</text>
-<rect x="336" y="172" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="414" y="192" text-anchor="middle" class="v">NestJS</text>
-<rect x="502" y="172" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="580" y="192" text-anchor="middle" class="v">Supabase</text>
-<rect x="668" y="172" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="746" y="192" text-anchor="middle" class="v">PostgreSQL</text>
+<rect x="160" y="172" width="87" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="203.5" y="192" text-anchor="middle" class="v">FastAPI</text>
+<rect x="257" y="172" width="78" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="296" y="192" text-anchor="middle" class="v">NestJS</text>
+<rect x="345" y="172" width="96" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="393" y="192" text-anchor="middle" class="v">Supabase</text>
+<rect x="451" y="172" width="114" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="508" y="192" text-anchor="middle" class="v">PostgreSQL</text>
 <text x="40" y="232" class="d" fill="#ffa657">cloud/</text>
-<rect x="170" y="212" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="248" y="232" text-anchor="middle" class="v">AWS</text>
-<rect x="336" y="212" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="414" y="232" text-anchor="middle" class="v">Google Cloud</text>
-<rect x="502" y="212" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="580" y="232" text-anchor="middle" class="v">Docker</text>
-<rect x="668" y="212" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="746" y="232" text-anchor="middle" class="v">GitHub Actions</text>
+<rect x="160" y="212" width="51" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="185.5" y="232" text-anchor="middle" class="v">AWS</text>
+<rect x="221" y="212" width="132" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="287" y="232" text-anchor="middle" class="v">Google Cloud</text>
+<rect x="363" y="212" width="132" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="429" y="232" text-anchor="middle" class="v">Huawei Cloud</text>
+<rect x="505" y="212" width="78" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="544" y="232" text-anchor="middle" class="v">Docker</text>
+<rect x="593" y="212" width="150" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="668" y="232" text-anchor="middle" class="v">GitHub Actions</text>
 <text x="40" y="272" class="d" fill="#f778ba">ia-y-más/</text>
-<rect x="170" y="252" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="248" y="272" text-anchor="middle" class="v">Gemini</text>
-<rect x="336" y="252" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="414" y="272" text-anchor="middle" class="v">Playwright</text>
-<rect x="502" y="252" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="580" y="272" text-anchor="middle" class="v">Telegram Bot</text>
-<rect x="668" y="252" width="156" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="746" y="272" text-anchor="middle" class="v">Cisco</text>
+<rect x="160" y="252" width="78" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="199" y="272" text-anchor="middle" class="v">Claude</text>
+<rect x="248" y="252" width="123" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="309.5" y="272" text-anchor="middle" class="v">Claude Code</text>
+<rect x="381" y="252" width="78" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="420" y="272" text-anchor="middle" class="v">Gemini</text>
+<rect x="469" y="252" width="114" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="526" y="272" text-anchor="middle" class="v">Playwright</text>
+<rect x="593" y="252" width="132" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="659" y="272" text-anchor="middle" class="v">Telegram Bot</text>
+<rect x="735" y="252" width="69" height="30" rx="6" fill="#161b22" stroke="#30363d"/><text x="769.5" y="272" text-anchor="middle" class="v">Cisco</text>
 </svg>
