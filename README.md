@@ -35,6 +35,9 @@ IDIOMAS       = Español (nativo) · Inglés B2
   <img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Java-437291?style=plastic&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=plastic&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=plastic&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=plastic&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=plastic&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=plastic&logo=vite&logoColor=white" />
@@ -46,8 +49,11 @@ IDIOMAS       = Español (nativo) · Inglés B2
   <img src="https://img.shields.io/badge/Docker-2496ED?style=plastic&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=plastic&logo=amazonwebservices&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=plastic&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Huawei_Cloud-CF0A2C?style=plastic&logo=huawei&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=plastic&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=plastic&logo=playwright&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=plastic&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=plastic&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=plastic&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=plastic&logo=telegram&logoColor=white" />
   <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=plastic&logo=cisco&logoColor=white" />
@@ -76,10 +82,10 @@ Asistente conversacional para que pequeñas empresas registren ventas y gastos (
 </details>
 
 <details>
-<summary><b>QaliRoad · SafetyTech para monitoreo de conductores</b></summary>
+<summary><b>QaliRoad · SafetyTech para monitoreo de conductores 🏆</b></summary>
 <br>
 
-Sistema de monitoreo de conductor asistido por IA. La detección corre 100% en el navegador (somnolencia con EAR/PERCLOS, bostezos, distracción y uso de teléfono) y una arquitectura de microservicios se encarga de alertas, reportes, notificaciones por Telegram y panel de supervisión en tiempo real.
+Sistema de monitoreo de conductor asistido por IA. La detección corre 100% en el navegador (somnolencia con EAR/PERCLOS, bostezos, distracción y uso de teléfono) y una arquitectura de microservicios se encarga de alertas, reportes, notificaciones por Telegram y panel de supervisión en tiempo real. **1er puesto** en la Feria ABET de la FIEE-UNI.
 
 `Stack:` React 19 · Vite · TypeScript · NestJS (6 microservicios) · Docker Compose · Supabase · MediaPipe · TF.js · GitHub Actions
 
