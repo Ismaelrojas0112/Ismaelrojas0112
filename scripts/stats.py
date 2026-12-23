@@ -65,7 +65,7 @@ def render(user):
 
     filas = [
         ("Nombre", "Ismael Rojas Carlos"),
-        ("Rol", "Cloud & Automation Engineer"),
+        ("Rol", "Cloud & Automation Engineer · AI Builder"),
         ("Contribuciones", "%d en el último año" % cal["totalContributions"]),
         ("Días activos", plural(activos, "día", "días")),
         ("Mejor racha", plural(mejor, "día seguido", "días seguidos")),
@@ -88,9 +88,10 @@ def render(user):
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:15px}
 .k{fill:#58a6ff;font-weight:600}.v{fill:#e6edf3}.s{fill:#c9d1d9;font-size:13px}.t{fill:#8b949e;font-size:13px}.p{fill:#3fb950;font-weight:600}
-.n{animation:n 2.4s infinite}.n1{animation-delay:.3s}.n2{animation-delay:.6s}
-@keyframes n{0%%,100%%{opacity:.55}40%%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.n{animation:none}}
+.n{animation:n 2.4s infinite}.n1{animation-delay:.3s}.n2{animation-delay:.6s}.f{stroke-dasharray:6 5;animation:f 1s linear infinite}
+@keyframes n{0%%,100%%{opacity:.65}40%%{opacity:1}}
+@keyframes f{to{stroke-dashoffset:-11}}
+@media (prefers-reduced-motion:reduce){.n,.f{animation:none}}
 </style>
 <clipPath id="c"><rect x="300" y="278" width="520" height="10" rx="5"/></clipPath>
 <rect x=".5" y=".5" width="859" height="359" rx="10" fill="#0d1117" stroke="#30363d"/>
@@ -98,9 +99,29 @@ text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,mo
 <circle cx="22" cy="19" r="6" fill="#ff5f56"/><circle cx="42" cy="19" r="6" fill="#ffbd2e"/><circle cx="62" cy="19" r="6" fill="#27c93f"/>
 <text x="430" y="23" text-anchor="middle" class="t">ismael@github: ~</text>
 <text x="40" y="72"><tspan class="p">ismael@github</tspan><tspan class="v">:~$ git stats --global</tspan></text>
-<g transform="translate(152 218)"><path d="M-62 50a38 38 0 0 1-6-75a52 52 0 0 1 98-22a42 42 0 0 1 48 41a30 30 0 0 1-8 56z" transform="scale(1.2)" fill="#161b22" stroke="#58a6ff" stroke-width="2.50" stroke-linejoin="round"/>
-<g transform="translate(4 -2)"><path d="M-52 -20L0 -38M-52 -20L0 0M-52 -20L0 38M-52 20L0 -38M-52 20L0 0M-52 20L0 38M0 -38L52 -20M0 -38L52 20M0 0L52 -20M0 0L52 20M0 38L52 -20M0 38L52 20" stroke="#484f58" stroke-width="1.5" fill="none"/>
-<circle class="n n0" cx="-52" cy="-20" r="8" fill="#3fb950"/><circle class="n n0" cx="-52" cy="20" r="8" fill="#3fb950"/><circle class="n n1" cx="0" cy="-38" r="8" fill="#58a6ff"/><circle class="n n1" cx="0" cy="0" r="8" fill="#58a6ff"/><circle class="n n1" cx="0" cy="38" r="8" fill="#58a6ff"/><circle class="n n2" cx="52" cy="-20" r="8" fill="#bc8cff"/><circle class="n n2" cx="52" cy="20" r="8" fill="#bc8cff"/></g></g>
+<g transform="translate(152 0)">
+<path d="M-58 104q-13 0-13 13v13q0 13-13 13q13 0 13 13v13q0 13 13 13M58 104q13 0 13 13v13q0 13 13 13q-13 0-13 13v13q0 13-13 13" fill="none" stroke="#3fb950" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 118V104" stroke="#bc8cff" stroke-width="3.5"/>
+<circle class="n" cx="0" cy="100" r="5.500" fill="#bc8cff"/>
+<rect x="-38" y="118" width="76" height="60" rx="17" fill="#161b22" stroke="#bc8cff" stroke-width="3.500"/>
+<rect class="n n1" x="-20" y="136" width="10" height="15" rx="5" fill="#58a6ff"/>
+<rect class="n n1" x="10" y="136" width="10" height="15" rx="5" fill="#58a6ff"/>
+<path d="M-10 162q10 7 20 0" fill="none" stroke="#58a6ff" stroke-width="3" stroke-linecap="round"/>
+<path class="f" d="M-14 206V182" stroke="#3fb950" stroke-width="2.5" fill="none"/>
+<path class="f" d="M0 206V182" stroke="#3fb950" stroke-width="2.5" fill="none"/>
+<path class="f" d="M14 206V182" stroke="#3fb950" stroke-width="2.5" fill="none"/>
+<path d="M-62 50a38 38 0 0 1-6-75a52 52 0 0 1 98-22a42 42 0 0 1 48 41a30 30 0 0 1-8 56z" transform="translate(-4 290)scale(0.98)" fill="#161b22" stroke="#58a6ff" stroke-width="3.06" stroke-linejoin="round"/>
+<g transform="translate(1 287)">
+<path d="M-40 -15L0 -28M-40 -15L0 0M-40 -15L0 28M-40 15L0 -28M-40 15L0 0M-40 15L0 28M0 -28L40 -15M0 -28L40 15M0 0L40 -15M0 0L40 15M0 28L40 -15M0 28L40 15" stroke="#6e7681" stroke-width="1.5" fill="none"/>
+<circle class="n n0" cx="-40" cy="-15" r="6.5" fill="#3fb950"/>
+<circle class="n n0" cx="-40" cy="15" r="6.5" fill="#3fb950"/>
+<circle class="n n1" cx="0" cy="-28" r="6.5" fill="#58a6ff"/>
+<circle class="n n1" cx="0" cy="0" r="6.5" fill="#58a6ff"/>
+<circle class="n n1" cx="0" cy="28" r="6.5" fill="#58a6ff"/>
+<circle class="n n2" cx="40" cy="-15" r="6.5" fill="#bc8cff"/>
+<circle class="n n2" cx="40" cy="15" r="6.5" fill="#bc8cff"/>
+</g>
+</g>
 <path d="M300 100h520" stroke="#30363d"/>
 %s<g clip-path="url(#c)">%s</g>%s
 </svg>
