@@ -18,7 +18,7 @@
 NOMBRE        = Nolberto Ismael Rojas Carlos
 ROL           = Cloud & Automation Engineer · AI Builder
 ESTUDIA       = Ing. de Telecomunicaciones @ UNI (9no ciclo)
-TRABAJA EN    = Entel Perú — Practicante de Cloud y Automatización
+TRABAJA_EN    = Entel Perú — Practicante de Cloud y Automatización
 LIDERA        = Vicepresidente IEEE Computational Intelligence Society (CIS) UNI
 CONSTRUYE     = PractiCIS · Qaipu · QaliRoad · FacturAI
 INTERESES     = Infraestructura cloud, agentes de IA, RAG, automatización
