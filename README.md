@@ -88,8 +88,6 @@ Asistente conversacional para que pequeñas empresas registren ventas y gastos (
 Sistema de monitoreo de conductor asistido por IA. La detección corre 100% en el navegador (somnolencia con EAR/PERCLOS, bostezos, distracción y uso de teléfono) y una arquitectura de microservicios se encarga de alertas, reportes, notificaciones por Telegram y panel de supervisión en tiempo real. **1er puesto** en la Feria ABET de la FIEE-UNI.
 
 `Stack:` React 19 · Vite · TypeScript · NestJS (6 microservicios) · Docker Compose · Supabase · MediaPipe · TF.js · GitHub Actions
-
-[🔗 Ver repositorio](https://github.com/Ismaelrojas0112/QaliRoad)
 </details>
 
 <details>
